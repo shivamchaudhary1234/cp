@@ -1,0 +1,1 @@
+{"name":"Local: prrr","url":"c:\\Users\\SHIVAM\\Desktop\\cf\\prrr.cpp","tests":[{"id":1762893008000,"input":"4\n0 10 15 20\n10 0 35 25\n15 35 0 30\n20 25 30 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\SHIVAM\\Desktop\\cf\\prrr.cpp","group":"local","local":true}
